@@ -1,0 +1,100 @@
+
+.job-cart {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    position: relative;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden; 
+}
+
+
+.job-cart:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-color: #006633;
+}
+
+
+.save-btn {
+    float: right;
+    background-color: #006633;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background 0.3s;
+}
+
+.save-btn:hover {
+    background-color: #004d26;
+}
+
+
+.job-cart h3 {
+    margin: 0 0 12px 0;
+    color: #006633;
+    font-size: 1.4rem;
+    padding-right: 100px; 
+}
+
+
+.meta-info {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 15px;
+    display: block;
+}
+
+.meta-info strong {
+    color: #333;
+    font-weight: 600;
+}
+
+
+.job-cart p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.5;
+    margin-bottom: 15px;
+}
+
+
+.apply-link {
+    display: inline-block;
+    color: #28a745; 
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: color 0.2s;
+}
+
+.apply-link:hover {
+    color: #006633;
+    text-decoration: underline;
+}
+
+
+.job-cart::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+@media (max-width: 500px) {
+    .save-btn {
+        float: none;
+        width: 100%;
+        margin-bottom: 15px;
+    }
+    .job-cart h3 {
+        padding-right: 0;
+    }
+}

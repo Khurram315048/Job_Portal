@@ -1,0 +1,168 @@
+
+.main-layout {
+    display: flex;
+    max-width: 1200px;
+    margin: 30px auto;
+    gap: 30px;
+    padding: 0 15px;
+    align-items: flex-start; 
+}
+
+
+
+.sidebar {
+    flex: 0 0 280px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    border-top: 4px solid #006633;
+}
+
+
+
+.job-list-container {
+    flex: 1; 
+    display: flex;
+    flex-direction: column; 
+    gap: 20px;
+}
+
+.job-filter h4 {
+    color: #006633;
+    font-size: 1.1rem;
+    margin: 25px 0 12px 0;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #f0f0f0;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+
+
+.job-cart { 
+    background: #ffffff;
+    border: 1px solid #e0e0e0; 
+    padding: 25px; 
+    border-radius: 8px; 
+    width: 100%; 
+    box-sizing: border-box;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05); 
+    transition: transform 0.2s ease;
+}
+
+.job-cart:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.job-cart h3 { 
+    margin: 0 0 10px 0; 
+    color: #006633; 
+    font-size: 1.5em; 
+}
+
+.job-filter ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+.job-filter li {
+    margin-bottom: 5px;
+}
+.job-filter li a {
+    display: block;
+    padding: 10px 15px;
+    color: #444;
+    text-decoration: none;
+    font-size: 0.95rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    background-color: transparent;
+    border-left: 3px solid transparent; 
+}
+
+.job-filter li a:hover {
+    background-color: #f0faf4; 
+    color: #006633;
+    border-left: 3px solid #006633; 
+    padding-left: 20px; 
+}
+
+
+
+.job-filter p {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.job-filter p a {
+    display: inline-block;
+    padding: 8px 20px;
+    color: #cc0000 !important;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border: 1px solid #ffcccc;
+    border-radius: 20px;
+    transition: background 0.3s;
+}
+
+.job-filter p a:hover {
+    background-color: #fff5f5;
+    border-color: #cc0000;
+}
+
+
+.meta-info { 
+    font-size: 0.9em; 
+    color: #666; 
+    line-height: 1.8; 
+    margin-bottom: 15px; 
+}
+
+.meta-info strong {
+    color: #333;
+}
+
+
+.save-btn { 
+    background: #006633; 
+    color: white; 
+    border: none; 
+    padding: 8px 16px; 
+    border-radius: 4px; 
+    cursor: pointer; 
+    float: right; 
+    font-weight: 600;
+}
+
+.save-btn:hover { 
+    background: #004d26; 
+}
+
+.apply-link { 
+    display: inline-block; 
+    margin-top: 10px; 
+    color: #28a745; 
+    font-weight: bold; 
+    text-decoration: none; 
+    font-size: 1.05em;
+}
+
+.apply-link:hover { 
+    text-decoration: underline; 
+}
+
+
+@media (max-width: 900px) {
+    .main-layout {
+        flex-direction: column; 
+    }
+    .sidebar {
+        width: 100%;
+        flex: none;
+        box-sizing: border-box;
+    }
+}

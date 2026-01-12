@@ -1,0 +1,29 @@
+[
+    {
+        "save_id": "69649495cc1d9",
+        "user_id": "1",
+        "job_id": "4",
+        "job_title": "PHP Developer",
+        "publish_date": "2026-01-17",
+        "city_name": "Lahore",
+        "status": "Saved"
+    },
+    {
+        "save_id": "696496c1c377d",
+        "user_id": "1",
+        "job_id": "3",
+        "job_title": "Mechanical Engineer",
+        "publish_date": "2026-01-06",
+        "city_name": "Lahore",
+        "status": "Saved"
+    },
+    {
+        "save_id": "6964ad913cc45",
+        "user_id": "1",
+        "job_id": "5",
+        "job_title": "Python Intern",
+        "publish_date": "2026-01-15",
+        "city_name": "Sargodha",
+        "status": "Saved"
+    }
+]
