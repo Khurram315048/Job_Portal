@@ -19,7 +19,7 @@ if(isset($_POST['user_login'])){
         exit();
     } 
     else{
-        header('Location: ../user_module/user_profile.php');
+        header("Location: ../user_module/user_profile.php");
         exit();
     }
 }

@@ -23,7 +23,7 @@ include_once '../includes/header.php';
          <br><input type="email" name="user_email" id="user_email" placeholder="e.g example@gmail.com">
           <br><label for="password">Password</label><br>
           <input type="password" name="user_password" id="user_password" placeholder="e.g #XYZ123@">
-          <br><input type="submit" name="user_register" onclick="return check_signupData()">
+          <br><input type="submit" name="user_register" value="Signup"  onclick="return check_signupData()">
     </form>
     <br><p><a href="../user_module/user_login.php">Already Registered?</a></P>
 </body>
